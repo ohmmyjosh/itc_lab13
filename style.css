@@ -1,0 +1,54 @@
+/* Basic Reset */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #771a09;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #380000;
+}
+
+/* Headings */
+h1 {
+    font-size: 2em;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+h2 {
+    color: #871212;
+    border-bottom: 2px solid #380000;
+    padding-bottom: 5px;
+}
+
+/* Content Sections */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+section {
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #771a09;
+    color: white;
+    padding: 10px;
+    font-size: 0.9em;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+}
