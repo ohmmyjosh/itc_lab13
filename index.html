@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me – Josh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>About Me: <em>Josh</em></h1>
+        <p id="greeting"></p>
+        <p><strong>Date & Time:</strong> <span id="datetime"></span></p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction</h2>
+            <p>Hello! My name is <strong>Josh</strong>. I’m a cybersecurity student at BYU. I also play guitar and piano and make music.</p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <p>I study cybersecurity at <em>Brigham Young University</em> where I'm learn about topics like networking, encryption, and ethical hacking.</p>
+        </section>
+
+        <section>
+            <h2>Interests & Hobbies</h2>
+            <p> I play piano and guitar and sing and make music. I also like to play games like Magic: the Gathering, Super Smash Bros Melee, Clash Royale, and Pokemon Go</p>
+        </section>
+
+        <section>
+            <h2>Goals</h2>
+            <p>My main educational goal is to become a <strong>cybersecurity analyst</strong> who helps protect systems and data from real world attacks.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created for IT&C 101 HTML Lab</p>
+    </footer>
+
+    <script>
+        document.getElementById("datetime").textContent = new Date().toLocaleString();
+
+        const hour = new Date().getHours();
+        const greeting = (hour < 12) ? "Good morning!" : 
+                         (hour < 18) ? "Good afternoon!" : 
+                         "Good evening!";
+        document.getElementById("greeting").textContent = greeting;
+    </script>
+</body>
+</html>
